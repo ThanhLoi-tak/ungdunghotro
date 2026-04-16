@@ -1,0 +1,10 @@
+{
+    "name": "Lợi",
+    "age": "19",
+    "gender": "Nam",
+    "height": 160.0,
+    "weight": 50.0,
+    "diabetes_type": "Type 1",
+    "bmi": 19.53,
+    "daily_cal_limit": 1800
+}
